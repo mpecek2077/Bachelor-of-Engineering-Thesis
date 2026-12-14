@@ -20,7 +20,7 @@ try {
       data: {
         name: "Smoke Lotka Admin",
         slug,
-        description: "Część testowa Etapu 3",
+        description: "Część testowa panelu administratora",
         pricePln: 123.45,
         generationId: generation.id,
       },

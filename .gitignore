@@ -47,15 +47,3 @@ next-env.d.ts
 # uploaded custom 3D models (keep folder via .gitkeep)
 /uploads/custom/*
 !/uploads/custom/.gitkeep
-
-# Lokalne notatki robocze i narzedzia deweloperskie
-AGENTS.md
-*-status.md
-etap-*-status.md
-wizualka-status.md
-custom-wycena-status.md
-ux-polish-*.md
-SCENARIUSZ-E2E.md
-/docs/
-.agents/
-skills-lock.json
